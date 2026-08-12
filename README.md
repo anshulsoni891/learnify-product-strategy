@@ -1,23 +1,32 @@
 # 🎓 Learnify Product Strategy: Overcoming the Lesson 4 Motivation Cliff
 
+[![Developer](https://img.shields.io/badge/Developed%20By-Anshul%20Soni-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshulsoni891)
 [![Vercel Deployment](https://img.shields.io/badge/Vercel-Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://learnify-product-strategy.vercel.app)
 [![Localhost Server](https://img.shields.io/badge/Localhost-http%3A%2F%2Flocalhost%3A3000-6366F1?style=for-the-badge&logo=node.js&logoColor=white)](http://localhost:3000)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshulsoni891/learnify-product-strategy)
-[![Product Strategy](https://img.shields.io/badge/Role-Product_Intern_Assignment-10B981?style=for-the-badge)](https://learnify-product-strategy.vercel.app)
 
-> **Executive Product Assignment & Strategy Portal**  
+> **Executive Product Strategy & Interactive Web Portal**  
+> **Developed by:** Anshul Soni  
 > A data-driven behavioral product strategy and interactive web application designed to reduce the **70% user drop-off cliff** after Lesson 3 in Learnify, a gamified EdTech platform for middle-school students.
 
 ---
 
-## 🌐 Quick Access & Deployment Links
+## 🌐 Quick Access & Live Links
 
-| Environment | URL / Link | Description |
+| Description | URL / Link | Environment |
 | :--- | :--- | :--- |
-| **🚀 Live Vercel Production** | [**https://learnify-product-strategy.vercel.app**](https://learnify-product-strategy.vercel.app) | Public live deployment hosted on Vercel edge network |
-| **💻 Localhost Development** | [**http://localhost:3000**](http://localhost:3000) | Local Node HTTP server running in workspace |
-| **🐙 GitHub Repository** | [**github.com/anshulsoni891/learnify-product-strategy**](https://github.com/anshulsoni891/learnify-product-strategy) | Full source code, visual components, & docs |
-| **📄 Download Word Doc** | [**Download .docx**](https://learnify-product-strategy.vercel.app/Learnify_Product_Strategy_Final.docx) | Executive formatted strategy proposal |
+| **🚀 Live Production Site** | [**https://learnify-product-strategy.vercel.app**](https://learnify-product-strategy.vercel.app) | Live Edge Deployment |
+| **💻 Localhost Development** | [**http://localhost:3000**](http://localhost:3000) | Local Workspace Server |
+| **🐙 GitHub Repository** | [**github.com/anshulsoni891/learnify-product-strategy**](https://github.com/anshulsoni891/learnify-product-strategy) | Source Code & Docs |
+| **📄 Download Strategy Doc** | [**Download Word Doc (.docx)**](https://learnify-product-strategy.vercel.app/Learnify_Product_Strategy_Final.docx) | Formatted Executive Proposal |
+
+---
+
+## 👨‍💻 Project Metadata & Credit
+* **Author & Developer:** **Anshul Soni**
+* **Role:** Product Management Intern
+* **Target Audience:** VP of Product & Lead EdTech Design Team
+* **Product:** Learnify (Middle-School Gamified Learning App)
 
 ---
 
@@ -27,7 +36,7 @@
 You are a Product Intern at **Learnify**, an EdTech mobile app for middle-school students (ages 11–14) that uses gamification (badges, points, levels) to make learning engaging. Product telemetry shows that while top-of-funnel acquisition is strong, **70% of new students drop off after completing just three lessons**. Student feedback indicates that initial gamified rewards feel "predictable, boring, and unmotivating."
 
 ### The Strategic Solution
-This repository contains a 2-part product intervention grounded in **Self-Determination Theory (SDT)**:
+Developed by **Anshul Soni**, this repository contains a 2-part product intervention grounded in **Self-Determination Theory (SDT)**:
 1. **Dynamic Mystery Reward Tiers ("Loot Chest System"):** Replaces static +50 XP badges with variable-ratio reward mechanics (Bronze, Silver, Gold, Platinum chests containing XP boosters, avatar cosmetics, and streak savers).
 2. **Daily Peer Micro-Challenges ("Squad Quests & Duels"):** Introduces safe, asynchronous 24-hour peer micro-challenges with pre-approved emoji reactions to fulfill middle-school students' core psychological need for social relatedness.
 
@@ -91,5 +100,7 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser.
 
 ---
 
-## 📄 License & Attribution
-Created for the Product Intern Assignment at Learnify. All code, design systems, and documentation are open for review.
+## 📄 Developed & Authored By
+**Anshul Soni** | Product Intern Candidate  
+*GitHub:* [github.com/anshulsoni891](https://github.com/anshulsoni891)  
+*Live Portal:* [learnify-product-strategy.vercel.app](https://learnify-product-strategy.vercel.app)
