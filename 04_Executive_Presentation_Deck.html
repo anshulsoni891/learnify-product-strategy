@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify Product Strategy Presentation Deck</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .slide-container {
+      width: 100%;
+      max-width: 960px;
+      height: 540px;
+      background: #1e293b;
+      border-radius: 20px;
+      border: 1px solid #334155;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .slide {
+      padding: 40px;
+      flex: 1;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .slide.active { display: flex; }
+
+    .slide-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 15px;
+    }
+    .slide-subtitle { color: #94a3b8; font-size: 1.1rem; margin-bottom: 25px; }
+
+    .deck-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #0f172a;
+      border-top: 1px solid #334155;
+    }
+    .btn-nav {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-nav:disabled { opacity: 0.4; cursor: not-allowed; }
+    .slide-counter { color: #94a3b8; font-weight: 600; font-size: 0.9rem; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .stat-card {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      border-left: 4px solid #6366f1;
+    }
+    .stat-num { font-size: 2.2rem; font-weight: 900; color: #a855f7; }
+    .stat-label { color: #cbd5e1; font-size: 0.9rem; margin-top: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="slide-container">
+
+    <!-- Slide 1: Title -->
+    <div class="slide active">
+      <div style="text-transform:uppercase; letter-spacing:1.5px; color:#6366f1; font-weight:700; font-size:0.85rem; margin-bottom:10px;">Executive Strategy Proposal</div>
+      <h1 class="slide-title" style="font-size:2.8rem;">Overcoming the Lesson 4 Motivation Cliff in Learnify</h1>
+      <p class="slide-subtitle">Transforming Middle-School EdTech Retention via Dynamic Reward Tiers & Daily Peer Challenges</p>
+      <div style="font-size:0.9rem; color:#64748b; margin-top:30px;">
+        Presented by: Product Management Intern | August 2026
+      </div>
+    </div>
+
+    <!-- Slide 2: Problem Statement -->
+    <div class="slide">
+      <h2 class="slide-title">The Challenge: 70% Drop-off at Lesson 4</h2>
+      <p class="slide-subtitle">Users sign up with enthusiasm, but hit a severe retention cliff after Lesson 3.</p>
+      
+      <div class="grid-2">
+        <div class="stat-card" style="border-color:#ef4444;">
+          <div class="stat-num" style="color:#f87171;">70% Churn</div>
+          <div class="stat-label">Students drop off after completing Lesson 3</div>
+        </div>
+        <div class="stat-card" style="border-color:#f59e0b;">
+          <div class="stat-num" style="color:#fbbf24;">Lesson 4 Cliff</div>
+          <div class="stat-label">Feedback: Static badges and generic XP lack motivation</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3: The 2 Core Features -->
+    <div class="slide">
+      <h2 class="slide-title">The Solution: 2-Part Gamification Reboot</h2>
+      <p class="slide-subtitle">Addressing Self-Determination Theory (Autonomy, Competence, & Relatedness)</p>
+      
+      <div class="grid-2">
+        <div class="stat-card">
+          <h3 style="color:#818cf8; margin-bottom:8px;">1. Dynamic Reward Tiers</h3>
+          <p style="font-size:0.85rem; color:#cbd5e1;">Replaces static badges with Bronze ➔ Platinum Mystery Chests featuring variable XP boosters, avatar cosmetics, & streak savers.</p>
+        </div>
+        <div class="stat-card" style="border-color:#10b981;">
+          <h3 style="color:#34d399; margin-bottom:8px;">2. Daily Peer Challenges</h3>
+          <p style="font-size:0.85rem; color:#cbd5e1;">Safe 24-hr asynchronous quiz duels & 3-person squad streaks with pre-approved emoji reactions.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4: Target Impact -->
+    <div class="slide">
+      <h2 class="slide-title">Projected Impact & Strategic Target</h2>
+      <p class="slide-subtitle">Quantifiable growth driven by behavioral mechanics</p>
+
+      <div class="grid-2">
+        <div class="stat-card">
+          <div class="stat-num">42.0%</div>
+          <div class="stat-label">Lesson 4 Retention Rate (LCRR) target vs. 30.0% baseline</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">6.8</div>
+          <div class="stat-label">Average Lessons completed per user/week vs. 4.2 baseline</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide Controls Footer -->
+    <div class="deck-controls">
+      <button id="prevBtn" class="btn-nav" onclick="changeSlide(-1)" disabled>◀ Previous</button>
+      <span id="counter" class="slide-counter">Slide 1 of 4</span>
+      <button id="nextBtn" class="btn-nav" onclick="changeSlide(1)">Next ▶</button>
+    </div>
+
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const counter = document.getElementById('counter');
+
+    function updateDeck() {
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === currentSlide));
+      prevBtn.disabled = currentSlide === 0;
+      nextBtn.disabled = currentSlide === slides.length - 1;
+      counter.textContent = `Slide ${currentSlide + 1} of ${slides.length}`;
+    }
+
+    function changeSlide(direction) {
+      currentSlide = Math.max(0, Math.min(slides.length - 1, currentSlide + direction));
+      updateDeck();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+  </script>
+
+</body>
+</html>
