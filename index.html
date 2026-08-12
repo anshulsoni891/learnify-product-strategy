@@ -14,25 +14,52 @@
     }
     header {
       background: #1e293b;
-      padding: 25px 40px;
+      padding: 18px 30px;
       border-bottom: 1px solid #334155;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
     }
     header h1 {
-      font-size: 1.6rem;
+      font-size: 1.4rem;
       background: linear-gradient(135deg, #6366f1, #a855f7);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    header p { color: #94a3b8; font-size: 0.9rem; }
+    header p { color: #94a3b8; font-size: 0.85rem; margin-top: 2px; }
+
+    .header-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-link {
+      background: #334155;
+      color: #f8fafc;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .btn-link:hover { background: #475569; }
+    .btn-live { background: #000000; border: 1px solid #38bdf8; color: #38bdf8; }
+    .btn-live:hover { background: #0f172a; }
+    .btn-download { background: #10b981; color: white; }
+    .btn-download:hover { background: #059669; }
 
     .nav-tabs {
       display: flex;
-      gap: 15px;
+      gap: 12px;
       background: #0f172a;
-      padding: 15px 40px;
+      padding: 12px 30px;
       border-bottom: 1px solid #334155;
       overflow-x: auto;
     }
@@ -40,9 +67,10 @@
       background: #1e293b;
       border: 1px solid #334155;
       color: #cbd5e1;
-      padding: 10px 20px;
-      border-radius: 10px;
+      padding: 8px 16px;
+      border-radius: 8px;
       font-weight: 600;
+      font-size: 0.85rem;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.2s;
@@ -57,7 +85,7 @@
 
     .main-view {
       width: 100%;
-      height: calc(100vh - 140px);
+      height: calc(100vh - 130px);
       border: none;
     }
   </style>
@@ -66,18 +94,27 @@
 
   <header>
     <div>
-      <h1>Learnify Product Strategy Portal</h1>
-      <p>Product Intern Assignment Deliverables • Complete Executive Package</p>
+      <h1>🎓 Learnify Product Strategy Portal</h1>
+      <p>Product Intern Role Solution • Overcoming the Lesson 4 Motivation Cliff</p>
     </div>
-    <div>
-      <a href="Learnify_Product_Strategy_Final.docx" download style="background:#10b981; color:white; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:700; font-size:0.85rem;">
-        📥 Download Word Doc (.docx)
+    <div class="header-actions">
+      <a href="https://learnify-product-strategy.vercel.app" target="_blank" class="btn-link btn-live">
+        🌐 Live Site (Vercel)
+      </a>
+      <a href="https://github.com/anshulsoni891/learnify-product-strategy" target="_blank" class="btn-link">
+        🐙 GitHub Repo
+      </a>
+      <a href="http://localhost:3000" class="btn-link">
+        💻 Localhost:3000
+      </a>
+      <a href="Learnify_Product_Strategy_Final.docx" download class="btn-link btn-download">
+        📥 Word Doc (.docx)
       </a>
     </div>
   </header>
 
   <div class="nav-tabs">
-    <button class="nav-btn active" onclick="loadView('01_User_Journey_Visualization.html', this)">🗺️ 1. User Journey</button>
+    <button class="nav-btn active" onclick="loadView('01_User_Journey_Visualization.html', this)">🗺️ 1. User Journey Flow</button>
     <button class="nav-btn" onclick="loadView('02_App_Screen_Mockups.html', this)">📱 2. Interactive App Mockups</button>
     <button class="nav-btn" onclick="loadView('03_AB_Testing_Plan.html', this)">🧪 3. A/B Testing Dashboard</button>
     <button class="nav-btn" onclick="loadView('04_Executive_Presentation_Deck.html', this)">📊 4. Executive Slide Deck</button>
